@@ -1,8 +1,7 @@
-
 # BrassicaEDB 2.0 Wiki
 
 > **Welcome to the BrassicaEDB 2.0 Wiki!**  
-> This wiki provides comprehensive documentation for the BrassicaEDB 2.0 platform. [Click](https://brassicaedb.com/)
+> This wiki provides comprehensive documentation for the BrassicaEDB 2.0 platform.
 >
 > **欢迎访问 BrassicaEDB 2.0 Wiki！**  
 > 本 Wiki 提供 BrassicaEDB 2.0 平台的完整文档。
@@ -143,33 +142,33 @@ A: Chrome (recommended), Firefox, Safari, Edge
 ## Team & Citation
 
 ### Core Team
-- **Xiaodong Li** (lxd1997xy@163.com)
-  - Lead Developer
-  - Database Architecture
 - **Boyu Meng** (1340516624@qq.com)
-  - Frontend Development
-  - User Interface Design
+  - Core member for data collection and analysis
+  - Participated in website design
+
+- **Xiaodong Li** (lxd1997xy@163.com)
+  - Project design, full-stack (frontend & backend) development
+
 - **Yuhong Wang** (wyhstar@email.swu.edu.cn)
-  - Data Analysis
-  - Documentation
-[Team information continues...]
+  - Frontend construction
+  - Project discussion and support
+
+- **Xueying Wang** (wxy632s@163.com)
+  - Backend development
+  - Data curation and analysis
+
+
 
 ### Citation
-```bibtex
-@article{BrassicaEDB2024,
-  title={BrassicaEDB 2.0: A comprehensive transcriptomic database...},
-  author={Li, X. and Meng, B. and Wang, Y. and ...},
-  journal={Nucleic Acids Research},
-  year={2024},
-  ...
-}
-```
+> The BrassicaEDB 2.0 platform is under continuous development. If you wish to reference or use the platform in your research, please refer to our [GitHub repository](https://github.com/yuhong2024/BrassicaEDB) for the latest information and updates.
+
+> BrassicaEDB 2.0 平台正在持续开发中，如需引用或应用本平台，请参考我们的 [GitHub 页面](https://github.com/yuhong2024/BrassicaEDB) 获取最新信息。
 
 ---
 
 ## Updates
 
-### Version 2.0 (2024)
+### Version 2.0 (2025)
 - Complete platform redesign
 - New analysis modules
 - Enhanced visualization
